@@ -1,4 +1,4 @@
-# *Welcome to the Markdown wiki!*
+# *Bienvenido a mi mundo pequeño saltamontes!*
 
 > Oscar Trevejo 1999 d.C - Las gallinas que entran por las que salen.
 ### Links directos:
