@@ -1,5 +1,7 @@
-Welcome to the Markdown wiki!
+# *Welcome to the Markdown wiki!*
 
+> Oscar Trevejo 1999 d.C - Las gallinas que entran por las que salen.
+### Links directos:
 * Portfolio: [Páxina 2](Páxina%202)
 * Information: [Páxina 3](Páxina%203)
 
