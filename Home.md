@@ -1,2 +1,2 @@
 Welcome to the Markdown wiki!
-[Páxina 1](Páxina%201)
+[Páxina 2](Páxina%202)
