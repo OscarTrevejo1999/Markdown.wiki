@@ -1,5 +1,5 @@
-Esta é a miña Terceiro páxina
+Information:
+
+Hola soy un chico muy majo que quiere aprobar Github.
 
 
-[Home](Home)
-[Páxina 2](Páxina%202)
